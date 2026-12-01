@@ -21,7 +21,7 @@ const homeLinks: NavItem[] = [
   { label: "Cuisine", href: "#food", id: "food" },
   { label: "Why Restro", href: "#experience", id: "experience" },
   { label: "Cities", href: "#cities", id: "cities" },
-  { label: "Live Tracking", href: "#tracking", id: "tracking" },
+  { label: "Live Tracking ss", href: "#tracking", id: "tracking" },
   { label: "For Vendors", href: "/partner-with-us", id: "vendors" },
   { label: "Contact", href: "/contact-us", id: "contact" },
 ];
