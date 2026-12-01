@@ -18,6 +18,7 @@ export function ShareActions({
 }: ShareActionsProps) {
   const [copied, setCopied] = useState(false);
 
+  
   const handleCopy = async () => {
     try {
       await navigator.clipboard.writeText(shareUrl);
