@@ -221,6 +221,7 @@ export default function PartnerTerms() {
                 </div>
 
                 {/* 8. Marketing & Intellectual Property */}
+                
                 <div className="relative pl-8 group">
                   <div className="absolute left-0 top-0 bottom-0 w-1 bg-blue-100 group-hover:bg-blue-600 transition-colors rounded-full"></div>
                   <h3 className="text-xl font-bold text-slate-900 mb-4 flex items-center">
