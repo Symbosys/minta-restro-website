@@ -29,6 +29,7 @@ const DAYS_OF_WEEK = [
   { id: 0, label: 'Sunday' },
 ];
 
+
 export default function Step3({ vendorData, onNext, onPrev }: { vendorData: any, onNext: (data?: any) => void, onPrev: () => void }) {
   // Shop Details
   const [shopName, setShopName] = useState('');
